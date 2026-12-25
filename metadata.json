@@ -1,0 +1,6 @@
+{
+  "name": "PeopleLens Work",
+  "description": "Assistente di intelligenza relazionale per il lavoro: analizza dinamiche con colleghi, responsabili e clienti, genera bozze pronte all'uso e tieni traccia dei progressi nel diario locale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
