@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import type {
   ActiveTab,
   AnalysisInput,
@@ -31,6 +31,7 @@ import { AnalysisOutput } from './components/AnalysisOutput.tsx';
 import { ArchiveView } from './components/ArchiveView.tsx';
 import { JournalView } from './components/JournalView.tsx';
 import { PrinciplesView } from './components/PrinciplesView.tsx';
+import { LoadingScreen } from './components/LoadingScreen.tsx';
 
 const EMPTY_INPUT: AnalysisInput = {
   scenario: 'Collega/Team',
@@ -48,10 +49,12 @@ function createId(prefix: string): string {
 }
 
 export default function App() {
+  const [showLoader, setShowLoader] = useState(true);
   const [activeTab, setActiveTab] = useState<ActiveTab>('analisi');
   const [input, setInput] = useState<AnalysisInput>(EMPTY_INPUT);
   const [errors, setErrors] = useState<ValidationErrors>({});
   const [currentAnalysis, setCurrentAnalysis] = useState<RelationalAnalysis | null>(null);
+  const handleLoaderComplete = useCallback(() => setShowLoader(false), []);
   const [analysisKey, setAnalysisKey] = useState(0);
   const [activeJournalEntryId, setActiveJournalEntryId] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -470,6 +473,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-white text-black relative">
+      {showLoader && <LoadingScreen onComplete={handleLoaderComplete} />}
       {showHomeBackground && <WalkingPeopleBackground />}
 
       <Header
