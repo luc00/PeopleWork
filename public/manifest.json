@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "PeopleWork",
+  "short_name": "PeopleWork",
+  "description": "Assistente di intelligenza relazionale per il lavoro: analizza dinamiche con colleghi, responsabili e clienti, genera bozze pronte all'uso e tieni traccia dei progressi nel diario locale.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

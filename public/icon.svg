@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="108" fill="#000000" />
+  <!-- Crisp minimalist PeopleWork walking emblem on baseline -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle horizon baseline -->
+    <line x1="112" y1="362" x2="400" y2="362" stroke-width="14" opacity="0.92" />
+    <!-- Iconic floating round head -->
+    <circle cx="272" cy="148" r="34" stroke="none" />
+    <!-- Forward-leaning rounded pill torso -->
+    <rect x="234" y="196" width="54" height="92" rx="27" transform="rotate(8 261 242)" stroke="none" />
+    <!-- Back leg -->
+    <line x1="252" y1="274" x2="206" y2="348" stroke-width="26" opacity="0.72" />
+    <!-- Front leg -->
+    <line x1="266" y1="274" x2="310" y2="348" stroke-width="26" />
+    <!-- Back arm -->
+    <line x1="272" y1="216" x2="314" y2="254" stroke-width="21" opacity="0.72" />
+    <!-- Front arm holding briefcase -->
+    <line x1="244" y1="218" x2="196" y2="262" stroke-width="21" />
+    <!-- Briefcase with cutout handle -->
+    <path d="M150 264 H210 V308 H150 Z" stroke-width="6" />
+    <rect x="169" y="246" width="22" height="18" rx="4" fill="none" stroke-width="8" />
+  </g>
+</svg>
